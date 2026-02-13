@@ -39,3 +39,7 @@ uv.lock
 # IDEs
 .vscode/
 .idea/
+AGENT.md
+
+# Database
+data/data.db
